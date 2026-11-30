@@ -824,13 +824,22 @@ h1 {
 
 .b-weken i {
   position: relative;
+  display: grid;
+  place-items: center;
   width: 24px;
   height: 24px;
   font-style: normal;
   font-size: 10.5px;
   font-weight: 700;
-  line-height: 24px;
-  text-align: center;
+}
+
+/* Het cijfer bijgesneden tot de hoogte van de cijfers zelf, zodat het midden van de ring ook het
+   midden van het cijfer is. Met alleen een regelhoogte hing dat af van het lettertype, en stond
+   het op de iPhone net niet in het midden (30-11-2026). */
+.b-weken b {
+  font-weight: inherit;
+  line-height: 1;
+  text-box: trim-both cap alphabetic;
 }
 
 .b-weken svg {
